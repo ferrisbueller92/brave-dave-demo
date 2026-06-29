@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Brave Dave — a little demo for Will</title>
+<meta name="description" content="A personalised colouring book demo — same character on every page, warm story, not AI-sounding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF9F0; --ink:#231F1A; --soft:#6F665A; --line:#ECE2D2;
+    --orange:#E0894A; --orange-deep:#C9722F; --card:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px}
+  .kicker{
+    font-family:'Inter',sans-serif; font-weight:600; font-size:.78rem;
+    letter-spacing:.16em; text-transform:uppercase; color:var(--orange-deep);
+  }
+  h1{font-family:'Fraunces',Georgia,serif; font-weight:600; line-height:1.08;
+     font-size:clamp(2.1rem,8vw,3.2rem); letter-spacing:-.01em; margin:.5rem 0 .9rem}
+  h2{font-family:'Fraunces',Georgia,serif; font-weight:600; line-height:1.12;
+     font-size:clamp(1.5rem,5.5vw,2.1rem); margin:0 0 .5rem; letter-spacing:-.01em}
+  h1 .o,h2 .o{color:var(--orange)}
+  p.lede{font-size:1.08rem; color:var(--ink)}
+  p.sub{color:var(--soft)}
+  section{padding:42px 0}
+  section + section{border-top:1px solid var(--line)}
+
+  /* hero */
+  .hero{padding-top:46px}
+  .hero-art{margin-top:26px; background:var(--card); border:1px solid var(--line);
+    border-radius:20px; padding:14px; box-shadow:0 18px 50px -28px rgba(80,55,20,.45)}
+  .hero-art img{width:100%; display:block; border-radius:10px}
+
+  /* gallery */
+  .note{display:inline-block; background:#fff; border:1px solid var(--line);
+    border-radius:999px; padding:7px 15px; font-size:.85rem; font-weight:600;
+    color:var(--orange-deep); margin-bottom:18px}
+  .grid{display:grid; grid-template-columns:1fr; gap:18px}
+  @media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:16px;
+    overflow:hidden; box-shadow:0 12px 34px -26px rgba(80,55,20,.4)}
+  .card img{width:100%; display:block}
+  .card .cap{padding:10px 14px 13px; font-size:.9rem; color:var(--soft);
+    font-family:'Fraunces',serif; font-style:italic}
+  .card .cap b{font-style:normal; color:var(--ink); font-weight:600}
+
+  /* cast */
+  .cast{background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:14px; margin-top:18px; box-shadow:0 12px 34px -26px rgba(80,55,20,.4)}
+  .cast img{width:100%; display:block; border-radius:10px}
+
+  /* story */
+  .story{background:#FFFDF7; border:1px solid var(--line); border-radius:18px;
+    padding:30px 26px; margin-top:18px; text-align:center}
+  .story p{font-family:'Fraunces',Georgia,serif; font-size:1.16rem; line-height:1.62;
+    color:#2b2620}
+  .story .first{font-weight:600; color:var(--orange); font-size:1.4em}
+
+  /* cta */
+  .cta{text-align:center}
+  .btns{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:20px}
+  .btn{display:inline-block; text-decoration:none; font-weight:600; font-size:1rem;
+    padding:14px 24px; border-radius:999px; transition:transform .12s ease}
+  .btn:active{transform:scale(.97)}
+  .btn-primary{background:var(--orange); color:#fff; box-shadow:0 12px 26px -12px rgba(201,114,47,.7)}
+  .btn-ghost{background:#fff; color:var(--ink); border:1px solid var(--line)}
+  .footer{padding:34px 0 50px; text-align:center; color:#a99a86; font-size:.82rem}
+  .footer .dot{margin:0 7px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">Will — have a look at this 👇</span>
+    <h1>I had a proper crack at your <span class="o">idea</span>.</h1>
+    <p class="lede">A personalised colouring book where the character actually <b>stays the same on every page</b> — and the story reads warm, not like a robot wrote it. The exact two things that were doing your head in.</p>
+    <p class="sub" style="margin-top:14px">This is a quick demo I built to show you they're both solved. Fair warning: the star is me. <b>Brave Dave.</b> Don't start.</p>
+    <div class="hero-art"><img src="img/cover.png" alt="Brave Dave — cover" loading="eager"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="note">Same face · same hair · same dodgy hoodie — 9 different scenes</span>
+    <h2>The bit you <span class="o">have</span> to see</h2>
+    <p class="sub">It's the same Dave on all nine pages — scared on one, brave on the next. The character never drifts halfway through the book. That was your big blocker. Scroll:</p>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><img src="img/pg1.png" alt="" loading="lazy"><div class="cap"><b>1.</b> Morning. Uh-oh.</div></div>
+      <div class="card"><img src="img/pg2.png" alt="" loading="lazy"><div class="cap"><b>2.</b> Everything, everywhere.</div></div>
+      <div class="card"><img src="img/pg3.png" alt="" loading="lazy"><div class="cap"><b>3.</b> Too big. Can't even start.</div></div>
+      <div class="card"><img src="img/pg4.png" alt="" loading="lazy"><div class="cap"><b>4.</b> Then the crew turns up.</div></div>
+      <div class="card"><img src="img/pg5.png" alt="" loading="lazy"><div class="cap"><b>5.</b> What's one tiny thing?</div></div>
+      <div class="card"><img src="img/pg6.png" alt="" loading="lazy"><div class="cap"><b>6.</b> Pick up one. Then one more.</div></div>
+      <div class="card"><img src="img/pg7.png" alt="" loading="lazy"><div class="cap"><b>7.</b> Step by step (someone ate the sandwich).</div></div>
+      <div class="card"><img src="img/pg8.png" alt="" loading="lazy"><div class="cap"><b>8.</b> Almost just so.</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How it <span class="o">holds together</span></h2>
+    <p class="sub">We draw the whole cast once and lock it — me, plus a little crew of three crabs (a clipboard one, a broom one, and a big soft hug one). Then every page is drawn against this one sheet, so nobody changes shape from page to page. That's the trick.</p>
+    <div class="cast"><img src="img/cast.jpg" alt="The locked cast sheet — Dave and three crabs" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>And the words don't <span class="o">sound AI</span></h2>
+    <p class="sub">Every page has a tiny story to read aloud — warm, a bit funny, and it lands on something a kid can actually do. Here's the last page:</p>
+    <div class="story">
+      <p><span class="first">B</span>y the time the sun went orange, the room was… well, almost just so. Dave sat down with his crew. He wasn't scared anymore. And he understood something he'd remember forever: brave isn't doing the whole mountain at once. Brave is just one small step — and then the next.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>This is just the <span class="o">spark</span></h2>
+    <p class="sub">Any kid, any superhero, any feeling — printed and posted to their door. There's heaps we can do from here. Give me a call and I'll show you where it goes.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="brave-dave-book.pdf" target="_blank" rel="noopener">📖 Flip through the whole book</a>
+    </div>
+  </div>
+</section>
+
+<div class="footer wrap">
+  Made by Dave for Will <span class="dot">·</span> a little Just Sorted experiment <span class="dot">·</span> Last updated 2026-06-29 AEST
+</div>
+
+</body>
+</html>
